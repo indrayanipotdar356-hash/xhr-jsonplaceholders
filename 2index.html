@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>xhr-3</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <style>
+        body{
+            background-color: black
+            
+        }
+        .spinner{
+            height:100vh;
+            width:100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position :fixed;
+            left:0;
+            top:0;
+            background-color: rgba(255,255,255,0.7);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-7">
+                <div class="card">
+                    <div class="card-body">
+                        <form id="postform">
+                            <div class="form-group">
+                            <label for="Title">Title</label>
+                            <input type="text" class="form-control" id="title">
+                            </div>
+                            <div class="form-group">
+                            <label for="content">Content</label>
+                            <textarea row="4" class="form-control" id="body"></textarea>
+                            </div>
+                            <div class="form-group">
+                            <label for="userid">UserId</label>
+                            <select class="form-control" id="userid">
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                                <option value="6">6</option>
+                                <option value="7">7</option>
+                                <option value="8">8</option>
+                                <option value="9">9</option>
+                                <option value="10">10</option>
+                            </select>
+                            <button type="submit" id="addbtn" class="btn btn-outline-success btn-block">Addbtn</button>
+                            <button type="button" id="updatebtn" class="btn btn-outline-danger btn-block d-none">Updatebtn</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row"id="postcontainer">
+            <div class="col-md-6 mt-5" id="123">
+                <div class="card h-100">
+                    <div class="card-header"><h3>Title</h3></div>
+                    <div class="card-body"><p class="mb-4">paragraph</p></div>
+                    <div class="card-footer">
+
+                        <button type="button" onclick="onedit(this)" class="btn btn-success">Edit</button>
+                        <button type="button" onclick="onremove(this)" class="btn btn-danger">Remove</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+ <div class="spinner d-none" id="spinner">
+  <div class="spinner-border text-primary" role="status">
+  <span class="sr-only">Loading...</span>
+</div>
+ </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./assets/js/2index.js"></script>
+</body>
+</html>

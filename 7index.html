@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <title>xhr-7</title>
+    <style>
+        body{
+            background-color: blueviolet;
+        }
+    </style>
+</head>
+<body>
+    
+<div class="container">
+    <h2 class="text-white mb-4">Todos Items</h2>
+    <div class="row mb-5">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <form id="formsubmit">
+                        <div class="form-group">
+                            <label for="title">Title</label>
+                            <input type="text" id="Title" class="form-control">
+                        </div>
+                         <div class="form-group">
+                            <label for="userid">userId</label>
+                            <select class="form-control" id="userid">
+                                 <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                                <option value="6">6</option>
+                                <option value="7">7</option>
+                                <option value="8">8</option>
+                                <option value="9">9</option>
+                                <option value="10">10</option>
+                            </select>
+                        </div>
+                         <div class="form-group">
+                            <label for="completed">Completed</label>
+                            <input type="text" id="complited" class="form-control">
+                        </div>
+              <div>
+                     <button type="submit" id="addbtn" class="btn btn-success btn-block">Add todo</button>
+
+                    <button type="button" id="updatebtn" class="btn btn-danger btn-block d-none">Update todo</button>
+               </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row" id="postcontainer">
+        <div class="col-md-6">
+             <div class="card">
+                <div class="card-header"><h3>userId</h3></div>
+                <div class="card-body"><p>Title</p><p>complited</p></div>
+                <div class="card-footer d-flex justify-content-between">
+
+                    
+                     <button type="button" onclick="onedit(this)" class="btn btn-success">Edit</button>
+                    <button type="button" onclick="onremove(this)" class="btn btn-danger">Remove</button>
+                </div>
+             </div>
+        </div>
+    </div>
+</div>
+
+
+    <script src="./assets/js/7app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+</html>
+
+
+
+
+
+
